@@ -1,10 +1,28 @@
 {
   "name": "cottcode",
-  "module": "index.ts",
+  "version": "1.0.0",
+  "description": "AI Coding TUI Assistant - A btop-style terminal interface for AI-powered coding",
+  "module": "src/index.ts",
   "type": "module",
   "private": true,
+  "bin": {
+    "cottcode": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch run src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "blessed": "^0.1.81",
+    "blessed-contrib": "^4.11.0",
+    "@clack/prompts": "^0.9.1",
+    "chalk": "^5.4.1",
+    "picocolors": "^1.1.1"
+  },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "@types/blessed": "^0.1.25"
   },
   "peerDependencies": {
     "typescript": "^5"
